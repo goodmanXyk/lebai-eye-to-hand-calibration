@@ -10,7 +10,7 @@
 > 记录（含首版与复核版的对比）见 [docs/07-results.md](docs/07-results.md)。
 >
 > 标定完之后用它做抓取的代码在另一个仓库：
-> [lebai_yolox_pick](http://gitlab.fai.xin/robot-dev/CZ_zhanting/lebai_yolox_pick)
+> [lebai_yolox_pick](https://github.com/goodmanXyk/lebai-yolox-grasp)
 > （YOLOX 检测 + 乐白机械臂抓取，内置了本次的 `T_base_cam`）。
 
 ---
