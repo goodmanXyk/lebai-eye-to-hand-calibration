@@ -1,0 +1,11 @@
+# 实测环境完整快照（conda env "eye2hand_lebai", Python 3.12.16）
+# 只列直接相关 + 构建工具；装法: pip install -r requirements.txt
+lebai_sdk==0.3.14
+nest-asyncio==1.6.0
+numpy==2.5.5
+opencv-contrib-python==5.1.0.95
+packaging==26.3
+pillow==13.0.0
+pyrealsense2==2.59.2.11152
+setuptools==84.2.1
+wheel==0.48.0

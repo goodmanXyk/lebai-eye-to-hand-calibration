@@ -1,0 +1,17 @@
+# 眼在手外手眼标定 —— Python 依赖
+# 实测环境: Windows 11 + Python 3.12 + conda env（本机叫 eye2hand_lebai，文档里统一叫 eye2hand）
+# 安装: pip install -r requirements.txt
+
+# 相机
+pyrealsense2==2.59.2.11152
+
+# 视觉算法（aruco / charuco 在 contrib 里，必须装 contrib 版）
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+
+# 机器人（乐白 LM3-L1 / LMG90）
+lebai-sdk==0.3.14
+nest-asyncio==1.6.0
+
+# 生成标定板 / 诊断图
+pillow==13.0.0

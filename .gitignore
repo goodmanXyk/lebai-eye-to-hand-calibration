@@ -1,0 +1,20 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.iml
+
+# ---- 采集与标定过程中的运行产物（脚本自动生成，几十 MB，不进仓库）----
+# samples/ 采图、verify/ 走点照片、board_check/ 板子自检图、T_base_cam.npy 等
+data/
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
